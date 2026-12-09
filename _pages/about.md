@@ -104,6 +104,40 @@ Publications
 ------
 (+: corresponding author)
 
+<!-- AutoHuman publication: begin -->
+<div id="autohuman-publication">
+  <a href="../AutoHuman/index.html"><img style="float: left" src="../hyximages/pub/autohuman.webp?v=8bd0a4f96f98" width="175px" alt="Smartphone capture, reconstructed AutoHuman character, facial animation and relighting"></a>
+</div>
+<div>
+  <img style="float: left" src="../hyximages/border_row2.png" width="10px" alt="">
+</div>
+<div>
+  <p style="line-height:125%">
+    <font size="4">
+      <b>AutoHuman: Automatic MetaHuman Creation from a Smartphone Video</b>
+      <br>
+    </font>
+    <font size="2">
+      <b>Yuxuan Han</b>,
+      <a href="http://xufeng.site/">Feng Xu</a>
+      <br>
+    </font>
+    <font size="2">
+      Technical Report
+      <br>
+    </font>
+    <font size="2">
+      <a href="" aria-disabled="true" onclick="return false;">[paper]</a> /
+      <a href="../AutoHuman/index.html">[project]</a> /
+      <a href="https://github.com/yxuhan/AutoHuman">[code]</a>
+    </font>
+  </p>
+</div>
+
+<br>
+<!-- AutoHuman publication: end -->
+
+
 <div>
   <img style="float: left" src="../hyximages/pub/siggraph26-opendelight.png" width="175px">
 </div>

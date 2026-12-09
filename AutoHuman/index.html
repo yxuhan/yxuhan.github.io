@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+
+<html>
+
+<head lang="en">
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+
+    <title>AutoHuman</title>
+
+    <meta name="description" content="AutoHuman: Automatic MetaHuman Creation from a Smartphone Video">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="stylesheet" href="./style/common/bootstrap.min.css">
+    <link rel="stylesheet" href="./style/common/font-awesome.min.css">
+    <link rel="stylesheet" href="./style/common/codemirror.min.css">
+    <link rel="stylesheet" href="./style/common/app.css">
+
+
+    <link rel="stylesheet" href="./style/local-fonts.css">
+    <link rel="stylesheet" href="./results.css">
+    <script src="./data.js" defer></script>
+    <script src="./app.js" defer></script>
+</head>
+
+<body>
+    <div class="container" id="main">
+        <div class="row">
+            <h1 class="col-md-20 text-center">
+                <br></br>
+                AutoHuman: Automatic MetaHuman Creation from a Smartphone Video
+                <br>
+                <small>
+                    Technical Report
+                    <!-- This webpage is still under construction ... -->
+                </small>
+            </h1>
+            <hr style="margin-top:0px">
+        </div>
+        <div class="row">
+            <div class="col-md-12 text-center">
+                <ul class="list-inline">
+                    <li><a href="https://yxuhan.github.io" style="font-size: 16px;">Yuxuan Han</a></li>
+                    <li><a href="http://xufeng.site/" style="font-size: 16px;">Feng Xu</a></li>
+                    <a></a><br>
+                    <li><a href="https://www.tsinghua.edu.cn/en/" style="font-size: 16px;">Tsinghua University</a></li>
+                </ul>
+            </div>
+        </div>
+
+
+        <div class="row">
+            <div class="col-md-4 col-md-offset-4 text-center">
+                <ul class="nav nav-pills nav-justified">
+                    <li>
+                        <a href="" aria-disabled="true" onclick="return false;">
+                            <img src="./assets/paper.png" height="60px" alt="First page of the technical report">
+                            <h4><strong>Paper</strong></h4>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://github.com/yxuhan/AutoHuman">
+                            <img src="./style/common/github.png" height="60px" alt="GitHub">
+                            <h4><strong>Code</strong></h4>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+
+        <div class="row">
+            <div class="col-md-12 col-md-offset-0 text-center">
+                <br></br>
+                <h2>
+                    Overview
+                </h2>
+                <hr style="margin-top:0px">
+                <img src="./assets/teaser.webp" class="img-responsive" alt="AutoHuman creates a personalized, animatable MetaHuman from a smartphone video captured in the wild."><br>
+                <p class="text-justify" style="font-size: 16px;">
+                    <b>AutoHuman</b> is a fully automatic pipeline that creates a personalized MetaHuman from a single smartphone video captured in the wild. It brings together illumination removal, geometry and material reconstruction, and MetaHuman creation in one workflow, reducing manual effort and relaxing lighting requirements during capture. The resulting character preserves the subject's appearance and can be animated and rendered under different lighting conditions.
+                </p>
+            </div>
+        </div>
+
+        <div class="row" id="results">
+            <div class="col-md-12 col-md-offset-0 text-center">
+                <br></br>
+                <h2>Results</h2>
+                <hr style="margin-top:0px">
+      <p class="results-intro">Select a subject and a view, then drag the divider to compare the captured image with the reconstructed MetaHuman.</p>
+      <div id="subjects" class="subjects" role="group" aria-label="Select a subject"></div>
+      <div class="comparison-layout">
+        <div class="preview-column">
+          <div class="comparison" id="comparison" style="--split:50%" aria-busy="true">
+            <img id="render-image" class="comparison-image" alt="MetaHuman rendering" draggable="false">
+            <img id="captured-image" class="comparison-image captured-layer" alt="Captured image" draggable="false">
+            <div class="image-label captured-label">Captured Image</div>
+            <label class="image-label render-label lighting-control" for="portrait-toggle">
+              <span id="render-label">MetaHuman · Base Color</span>
+              <input id="portrait-toggle" type="checkbox" role="switch" aria-label="Portrait lighting">
+              <span class="lighting-switch" aria-hidden="true"></span>
+            </label>
+            <div class="divider" aria-hidden="true"><span class="divider-handle"><svg viewBox="0 0 24 24"><path d="m9 7-5 5 5 5m6-10 5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+            <input id="comparison-slider" class="comparison-slider" type="range" min="0" max="100" value="50" aria-label="Captured image reveal" aria-valuetext="50% captured image, 50% MetaHuman rendering">
+            <div class="loading-state" id="loading-state" role="status">Loading comparison…</div>
+          </div>
+        </div>
+        <aside class="view-panel" aria-labelledby="views-heading">
+          <div class="view-panel-heading"><h3 id="views-heading">Views</h3><span id="view-count">1 / 8</span></div>
+          <div id="views" class="views" role="group" aria-label="Select a view"></div>
+        </aside>
+      </div>
+      <div class="animation-results" style="margin-top:36px;">
+        <p class="text-justify" style="font-size:16px;">The video below shows facial animation and relighting results for the reconstructed MetaHuman characters, demonstrating their expressions and appearance under different lighting conditions.</p>
+        <video id="facerom-video" controls playsinline preload="none" width="1920" height="968" poster="./assets/facerom_poster.jpg" aria-label="MetaHuman character animation and relighting results" style="display:block;width:100%;height:auto;">
+          <source src="./assets/FaceROM_8subjects_2x4.mp4" type="video/mp4">
+          Your browser does not support embedded video. <a href="./assets/FaceROM_8subjects_2x4.mp4">Open the animation and relighting video.</a>
+        </video>
+      </div>
+      <noscript><p>Please enable JavaScript to explore the interactive comparisons.</p></noscript>
+
+
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-md-12 col-md-offset-0">
+                <div class="text-center">
+                    <h2>
+                        Citation
+                    </h2>
+                </div>
+                <hr style="margin-top:0px">
+                <div class="form-group col-md-12 col-md-offset-0">
+                    <div class="CodeMirror cm-s-default CodeMirror-wrap" style="font-size: 16px;">
+                        <div
+                            style="overflow: hidden; position: relative; width: 3px; height: 0px; top: 4px; left: 4px; ">
+                            <textarea aria-label="Citation" readonly autocorrect="off" autocapitalize="off" spellcheck="false"
+                                style="position: absolute; padding: 0px; width: 1000px; height: 1em; outline: none;"
+                                tabindex="0"></textarea></div>
+                        <div class="CodeMirror-vscrollbar" cm-not-content="true">
+                            <div style="min-width: 1px; height: 0px;"></div>
+                        </div>
+                        <div class="CodeMirror-hscrollbar" cm-not-content="true">
+                            <div style="height: 100%; min-height: 1px; width: 0px;"></div>
+                        </div>
+                        <div class="CodeMirror-scrollbar-filler" cm-not-content="true"></div>
+                        <div class="CodeMirror-gutter-filler" cm-not-content="true"></div>
+                        <div class="CodeMirror-scroll" tabindex="-1">
+                            <div class="CodeMirror-sizer"
+                                style="margin-left: 0px; margin-bottom: -17px; border-right-width: 13px; min-height: 162px; padding-right: 0px; padding-bottom: 0px;">
+                                <div style="position: relative; top: 0px;">
+                                    <div class="CodeMirror-lines">
+                                        <div style="position: relative; outline: none;">
+                                            <div class="CodeMirror-measure"></div>
+                                            <div class="CodeMirror-measure"></div>
+                                            <div style="position: relative; z-index: 1;"></div>
+                                            <div class="CodeMirror-cursors">
+                                                <div class="CodeMirror-cursor"
+                                                    style="left: 4px; top: 0px; height: 17.1406px;">&nbsp;</div>
+                                            </div>
+                                            <div class="CodeMirror-code" style=""><pre class="CodeMirror-line"><span>@techreport{han2026autohuman,</span></pre>
+<pre class="CodeMirror-line"><span>  author = {Han, Yuxuan and Xu, Feng},</span></pre>
+<pre class="CodeMirror-line"><span>  title = {AutoHuman: Automatic MetaHuman Creation from a Smartphone Video},</span></pre>
+<pre class="CodeMirror-line"><span>  institution = {Tsinghua University},</span></pre>
+<pre class="CodeMirror-line"><span>  type = {Technical Report},</span></pre>
+<pre class="CodeMirror-line"><span>  year = {2026}</span></pre>
+<pre class="CodeMirror-line"><span>}</span></pre>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div style="position: absolute; height: 13px; width: 1px; top: 280px;"></div>
+                            <div class="CodeMirror-gutters" style="display: none; height: 300px;"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="row">
+            <div class="col-md-12 col-md-offset-0 text-center">
+                <br></br>
+                <h2>Acknowledgements</h2>
+                <hr style="margin-top:0px">
+                <p class="text-justify" style="font-size:16px;">The website template is from <a href="https://yxuhan.github.io/OpenDelight/index.html">OpenDelight</a>, originally adapted from <a href="https://yxuhan.github.io/AdaMPI/index.html">AdaMPI</a>.</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
