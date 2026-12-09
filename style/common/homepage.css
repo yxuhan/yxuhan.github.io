@@ -1,0 +1,24 @@
+/* Preserve the homepage's 175px / 75px thumbnails and 10px text gap.
+   Minimum float heights match the former 10px spacer images' aspect ratios. */
+.publication-thumbnail,
+.profile-thumbnail {
+  float: left;
+  margin-right: 10px;
+}
+.publication-thumbnail {
+  width: 175px;
+  min-height: 120.408163px;
+}
+.profile-thumbnail {
+  width: 75px;
+  min-height: 74.285714px;
+}
+.publication-thumbnail img,
+.publication-thumbnail video,
+.profile-thumbnail img {
+  display: block;
+  float: none;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+}

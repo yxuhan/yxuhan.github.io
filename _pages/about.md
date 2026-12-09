@@ -8,10 +8,10 @@ redirect_from:
   - /about.html
 ---
 
-I am currently a 4th-year Ph.D. student at [Tsinghua University](https://www.tsinghua.edu.cn/en/), under the supervision of Prof. [Feng Xu](http://xufeng.site/).
-Before that, I received my B.S. degree of Computer Science ([Xuteli School](https://xuteli.bit.edu.cn/english/index.htm)) from [Beijing Institute of Technology](https://english.bit.edu.cn/) at 2022, under the supervision of Prof. [Ying Fu](https://ying-fu.github.io/) and Dr. [Jiaolong Yang](https://jlyang.org/).
+I am currently in the final year of my Ph.D. at [Tsinghua University](https://www.tsinghua.edu.cn/en/), under the supervision of Prof. [Feng Xu](http://xufeng.site/).
+Before that, I received my B.S. degree in Computer Science ([Xuteli School](https://xuteli.bit.edu.cn/english/index.htm)) from [Beijing Institute of Technology](https://english.bit.edu.cn/) in 2022, under the supervision of Prof. [Ying Fu](https://ying-fu.github.io/) and Dr. [Jiaolong Yang](https://jlyang.org/).
 
-My research interests lies at the intersection of machine learning, computer vision, and computer graphics, including neural rendering, visual geometric computing, and face modeling.
+My research interests lie at the intersection of machine learning, computer vision, and computer graphics, including neural rendering, visual geometric computing, and face modeling.
 
 
 <!-- ############## -->
@@ -20,10 +20,11 @@ My research interests lies at the intersection of machine learning, computer vis
 
 News
 ------
-* [2026.4] One paper accepted to IJCV'2026.
-* [2026.4] One paper accepted to SIGGRAPH'2026 (Journal Track).
-* [2026.3] One paper accepted to CVPR'2026.
-* [2025.11] One paper accepted to AAAI'2026 (as corresponding author).
+* [2026.12] Received the National Scholarship for Ph.D. students at Tsinghua University!
+* [2026.4] Received the China3DV Academic Rising Star award (6 candidates per year)!
+<!-- * [2026.3] One paper accepted to SIGGRAPH'2026 (Journal Track). -->
+<!-- * [2026.3] One paper accepted to CVPR'2026. -->
+<!-- * [2025.11] One paper accepted to AAAI'2026 (as corresponding author). -->
 <!-- * [2023.3] One paper accepted to CVPR'2023. -->
 <!-- * [2022.5] One paper accepted to SIGGRAPH'2022. -->
 <!-- * [2021.5] One paper accepted to IJCAI'2021. -->
@@ -36,8 +37,7 @@ Education Experience
 ------
 <!-- <img style="float: left; width: 15%" src="..\hyximages\edu\BIT.jpeg"> -->
 <div>
-<img style="float: left; width: 75px" src="../hyximages/edu/THU.webp" loading="lazy" decoding="async">
-<img style="float: left" src="../hyximages/border_row1.png" width="10px">
+<div class="profile-thumbnail"><img style="width: 75px" src="../hyximages/edu/THU.webp" loading="lazy" decoding="async"></div>
 <p style="line-height:125%">
   <font size="4"><b>Tsinghua University, Beijing, China</b><br></font> 
   <font size="2">September 2022 - June 2027 <br></font> 
@@ -48,8 +48,7 @@ Education Experience
 <br>
 
 <div>
-<img style="float: left; width: 75px" src="../hyximages/edu/BIT.webp" loading="lazy" decoding="async">
-<img style="float: left" src="../hyximages/border_row1.png" width="10px">
+<div class="profile-thumbnail"><img style="width: 75px" src="../hyximages/edu/BIT.webp" loading="lazy" decoding="async"></div>
 <p style="line-height:125%">
   <font size="4"><b>Beijing Institute of Technology, Beijing, China</b><br></font> 
   <font size="2">September 2018 - June 2022<br></font> 
@@ -105,11 +104,8 @@ Publications
 (+: corresponding author)
 
 <!-- AutoHuman publication: begin -->
-<div id="autohuman-publication">
-  <a href="../AutoHuman/index.html"><img style="float: left" src="../hyximages/pub/autohuman.webp?v=8bd0a4f96f98" width="175px" alt="Smartphone capture, reconstructed AutoHuman character, facial animation and relighting" loading="lazy" decoding="async"></a>
-</div>
-<div>
-  <img style="float: left" src="../hyximages/border_row2.png" width="10px" alt="">
+<div id="autohuman-publication" class="publication-thumbnail">
+  <a href="../AutoHuman/index.html"><img src="../hyximages/pub/autohuman.webp?v=8bd0a4f96f98" width="175px" alt="Smartphone capture, reconstructed AutoHuman character, facial animation and relighting" loading="lazy" decoding="async"></a>
 </div>
 <div>
   <p style="line-height:125%">
@@ -138,11 +134,8 @@ Publications
 <!-- AutoHuman publication: end -->
 
 
-<div>
-  <img style="float: left" src="../hyximages/pub/siggraph26-opendelight.webp" width="175px" loading="lazy" decoding="async">
-</div>
-<div>
-  <img style="float: left" src="../hyximages/border_row2.png" width="10px">
+<div class="publication-thumbnail">
+  <img src="../hyximages/pub/siggraph26-opendelight.webp" width="175px" loading="lazy" decoding="async">
 </div>
 <div>
   <p style="line-height:125%">
@@ -174,11 +167,8 @@ Publications
 
 <br>
 
-<div>
-  <img style="float: left" src="../hyximages/pub/preprint_wildcap.webp" width="175px" loading="lazy" decoding="async">
-</div>
-<div>
-  <img style="float: left" src="../hyximages/border_row2.png" width="10px">
+<div class="publication-thumbnail">
+  <img src="../hyximages/pub/preprint_wildcap.webp" width="175px" loading="lazy" decoding="async">
 </div>
 <div>
   <p style="line-height:125%">
@@ -210,11 +200,8 @@ Publications
 
 <br>
 
-<div>
-  <img style="float: left" src="../hyximages/pub/aaai2026-vggtface.webp" width="175px" loading="lazy" decoding="async">
-</div>
-<div>
-  <img style="float: left" src="../hyximages/border_row2.png" width="10px">
+<div class="publication-thumbnail">
+  <img src="../hyximages/pub/aaai2026-vggtface.webp" width="175px" loading="lazy" decoding="async">
 </div>
 <div>
   <p style="line-height:125%">
@@ -243,11 +230,8 @@ Publications
 
 <br>
 
-<div>
-  <img style="float: left" src="../hyximages/pub/siggraph25-CoRA++.webp" width="175px" loading="lazy" decoding="async">
-</div>
-<div>
-  <img style="float: left" src="../hyximages/border_row2.png" width="10px">
+<div class="publication-thumbnail">
+  <img src="../hyximages/pub/siggraph25-CoRA++.webp" width="175px" loading="lazy" decoding="async">
 </div>
 <div>
   <p style="line-height:125%">
@@ -279,11 +263,8 @@ Publications
 
 <br>
 
-<div>
-  <img style="float: left" src="../hyximages/pub/preprint2312-CoRA.webp" width="175px" loading="lazy" decoding="async">
-</div>
-<div>
-  <img style="float: left" src="../hyximages/border_row2.png" width="10px">
+<div class="publication-thumbnail">
+  <img src="../hyximages/pub/preprint2312-CoRA.webp" width="175px" loading="lazy" decoding="async">
 </div>
 <div>
   <p style="line-height:125%">
@@ -312,11 +293,8 @@ Publications
 
 <br>
 
-<div>
-  <img style="float: left" src="../hyximages/pub/cvpr23-ReflectanceMM.webp" width="175px" loading="lazy" decoding="async">
-</div>
-<div>
-  <img style="float: left" src="../hyximages/border_row2.png" width="10px">
+<div class="publication-thumbnail">
+  <img src="../hyximages/pub/cvpr23-ReflectanceMM.webp" width="175px" loading="lazy" decoding="async">
 </div>
 <div>
   <p style="line-height:125%">
@@ -344,11 +322,8 @@ Publications
 
 <br>
 
-<div>
-  <video style="float: left; width:175px; height:auto;" width="346" height="232" autoplay muted loop playsinline preload="none" data-lazy-video poster="../hyximages/pub/siggraph22-AdaMPI.poster.webp" aria-label="Animated novel view synthesis"><source data-src="../hyximages/pub/siggraph22-AdaMPI.mp4" type="video/mp4"></video>
-</div>
-<div>
-  <img style="float: left" src="../hyximages/border_row2.png" width="10px">
+<div class="publication-thumbnail">
+  <video style="width:175px; height:auto;" width="346" height="232" autoplay muted loop playsinline preload="none" data-lazy-video poster="../hyximages/pub/siggraph22-AdaMPI.poster.webp" aria-label="Animated novel view synthesis"><source data-src="../hyximages/pub/siggraph22-AdaMPI.mp4" type="video/mp4"></video>
 </div>
 <div>
   <p style="line-height:125%">
@@ -376,11 +351,8 @@ Publications
 
 <br>
 
-<div>
-  <img style="float: left" src="../hyximages/pub/ijcai21-IALS.webp" width="175px" loading="lazy" decoding="async">
-</div>
-<div>
-  <img style="float: left" src="../hyximages/border_row2.png" width="10px">
+<div class="publication-thumbnail">
+  <img src="../hyximages/pub/ijcai21-IALS.webp" width="175px" loading="lazy" decoding="async">
 </div>
 <div>
   <p style="line-height:125%">
@@ -412,8 +384,7 @@ Publications
 Professional Experience
 ------
 <div>
-<img style="float: left; width: 75px" src="../hyximages/prof/Microsoft.webp" loading="lazy" decoding="async">
-<img style="float: left" src="../hyximages/border_row1.png" width="10px">
+<div class="profile-thumbnail"><img style="width: 75px" src="../hyximages/prof/Microsoft.webp" loading="lazy" decoding="async"></div>
 <p style="line-height:125%">
   <font size="4"><b>Microsoft Research Asia, Beijing, China</b><br></font> 
   <font size="2">December 2021 - April 2022<br></font> 
@@ -433,10 +404,10 @@ Professional Activities
 
 Honors & Awards
 ------
-* [China3DV Academic Rising Star](https://mp.weixin.qq.com/s/QEFHJNH7X_zx_g9e0R-G_w) (6 candidates per year), 2026
-* [Meshy Fellowship Finalists](https://www.meshy.ai/blog/fellowship-2026) (20 candidates per year), 2026
-* Xu Scholarship Nomination (the highest honor in [BIT](https://english.bit.edu.cn/), 20 candidates per year), 2021
-* National Scholarship, 2020
+* National Scholarship @ THU, 2026
+* [China3DV Academic Rising Star](https://mp.weixin.qq.com/s/bz94ehjWE79ptKnD0qpc4w) (6 candidates per year), 2026 · <a href="../hyximages/awards/china3dv-academic-rising-star-2026.webp?v=36e64a421ba7&amp;view=inline" target="_blank" rel="noopener">certificate</a>
+* [Meshy Fellowship Finalist](https://www.meshy.ai/blog/fellowship-2026) (20 candidates per year), 2026 · <a href="../hyximages/awards/meshy-fellowship-finalist-2026.webp?view=inline" target="_blank" rel="noopener">announcement</a>
+* National Scholarship @ BIT, 2020
 
 
 <!-- ############## -->
