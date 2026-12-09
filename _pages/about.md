@@ -36,25 +36,25 @@ News
 Education Experience
 ------
 <!-- <img style="float: left; width: 15%" src="..\hyximages\edu\BIT.jpeg"> -->
-<div>
+<div class="homepage-list profile-list">
+<div class="homepage-entry">
 <div class="profile-thumbnail"><img style="width: 75px" src="../hyximages/edu/THU.webp" loading="lazy" decoding="async"></div>
-<p style="line-height:125%">
+<div class="entry-content"><p style="line-height:125%">
   <font size="4"><b>Tsinghua University, Beijing, China</b><br></font> 
   <font size="2">September 2022 - June 2027 <br></font> 
   <font size="2">Ph.D. in Software Engineering at <a href="https://www.thss.tsinghua.edu.cn/en/">School of Software</a><br></font>
-</p>  
+</p></div>
 </div>
 
-<br>
 
-<div>
+<div class="homepage-entry">
 <div class="profile-thumbnail"><img style="width: 75px" src="../hyximages/edu/BIT.webp" loading="lazy" decoding="async"></div>
-<p style="line-height:125%">
+<div class="entry-content"><p style="line-height:125%">
   <font size="4"><b>Beijing Institute of Technology, Beijing, China</b><br></font> 
   <font size="2">September 2018 - June 2022<br></font> 
   <font size="2">B.E. in Computer Science at <a href="https://xuteli.bit.edu.cn/">Xu Class</a><br></font>
   <font size="2"> <b>GPA 90.0, rank 2/56</b> <br></font>
-</p>  
+</p></div>
 </div>
 
 
@@ -99,15 +99,20 @@ Education Experience
 <br> -->
 
 
+</div>
+
 Publications
 ------
 (+: corresponding author)
 
+
+<div class="homepage-list publication-list">
 <!-- AutoHuman publication: begin -->
+<div class="homepage-entry">
 <div id="autohuman-publication" class="publication-thumbnail">
   <a href="../AutoHuman/index.html"><img src="../hyximages/pub/autohuman.webp?v=8bd0a4f96f98" width="175px" alt="Smartphone capture, reconstructed AutoHuman character, facial animation and relighting" loading="lazy" decoding="async"></a>
 </div>
-<div>
+<div class="entry-content">
   <p style="line-height:125%">
     <font size="4">
       <b>AutoHuman: Automatic MetaHuman Creation from a Smartphone Video</b>
@@ -129,15 +134,16 @@ Publications
     </font>
   </p>
 </div>
+</div>
 
-<br>
 <!-- AutoHuman publication: end -->
 
 
+<div class="homepage-entry">
 <div class="publication-thumbnail">
   <img src="../hyximages/pub/siggraph26-opendelight.webp" width="175px" loading="lazy" decoding="async">
 </div>
-<div>
+<div class="entry-content">
   <p style="line-height:125%">
     <font size="4">
       <b>Learning a Delighting Prior for Facial Appearance Capture in the Wild</b>
@@ -164,13 +170,14 @@ Publications
     </font>
   </p>
 </div>
+</div>
 
-<br>
 
+<div class="homepage-entry">
 <div class="publication-thumbnail">
   <img src="../hyximages/pub/preprint_wildcap.webp" width="175px" loading="lazy" decoding="async">
 </div>
-<div>
+<div class="entry-content">
   <p style="line-height:125%">
     <font size="4">
       <b>WildCap: Facial Albedo Capture in the Wild via Hybrid Inverse Rendering</b>
@@ -197,13 +204,14 @@ Publications
     </font>
   </p>
 </div>
+</div>
 
-<br>
 
+<div class="homepage-entry">
 <div class="publication-thumbnail">
   <img src="../hyximages/pub/aaai2026-vggtface.webp" width="175px" loading="lazy" decoding="async">
 </div>
-<div>
+<div class="entry-content">
   <p style="line-height:125%">
     <font size="4">
       <b>VGGTFace: Topologically Consistent Facial Geometry Reconstruction in the Wild</b>
@@ -227,13 +235,14 @@ Publications
     </font>
   </p>
 </div>
+</div>
 
-<br>
 
+<div class="homepage-entry">
 <div class="publication-thumbnail">
   <img src="../hyximages/pub/siggraph25-CoRA++.webp" width="175px" loading="lazy" decoding="async">
 </div>
-<div>
+<div class="entry-content">
   <p style="line-height:125%">
     <font size="4">
       <b>Facial Appearance Capture at Home with Patch-Level Reflectance Prior</b>
@@ -260,13 +269,14 @@ Publications
     </font>
   </p>
 </div>
+</div>
 
-<br>
 
+<div class="homepage-entry">
 <div class="publication-thumbnail">
   <img src="../hyximages/pub/preprint2312-CoRA.webp" width="175px" loading="lazy" decoding="async">
 </div>
-<div>
+<div class="entry-content">
   <p style="line-height:125%">
     <font size="4">
       <b>High-Quality Facial Geometry and Appearance Capture at Home</b>
@@ -290,13 +300,14 @@ Publications
     </font>
   </p>
 </div>
+</div>
 
-<br>
 
+<div class="homepage-entry">
 <div class="publication-thumbnail">
   <img src="../hyximages/pub/cvpr23-ReflectanceMM.webp" width="175px" loading="lazy" decoding="async">
 </div>
-<div>
+<div class="entry-content">
   <p style="line-height:125%">
     <font size="4">
       <b>Learning a 3D Morphable Face Reflectance Model from Low-cost Data</b>
@@ -319,13 +330,14 @@ Publications
     </font>
   </p>
 </div>
+</div>
 
-<br>
 
+<div class="homepage-entry">
 <div class="publication-thumbnail">
   <video style="width:175px; height:auto;" width="346" height="232" autoplay muted loop playsinline preload="none" data-lazy-video poster="../hyximages/pub/siggraph22-AdaMPI.poster.webp" aria-label="Animated novel view synthesis"><source data-src="../hyximages/pub/siggraph22-AdaMPI.mp4" type="video/mp4"></video>
 </div>
-<div>
+<div class="entry-content">
   <p style="line-height:125%">
     <font size="4">
       <b>Single-View View Synthesis in the Wild with Learned Adaptive Multiplane Images</b>
@@ -348,13 +360,14 @@ Publications
     </font>
   </p>
 </div>
+</div>
 
-<br>
 
+<div class="homepage-entry">
 <div class="publication-thumbnail">
   <img src="../hyximages/pub/ijcai21-IALS.webp" width="175px" loading="lazy" decoding="async">
 </div>
-<div>
+<div class="entry-content">
   <p style="line-height:125%">
     <font size="4">
       <b>Disentangled Face Attribute Editing via Instance-Aware Latent Space Search</b>
@@ -376,21 +389,26 @@ Publications
     </font>
   </p>
 </div>
+</div>
 
-<br>
 
 <!-- **** -->
 
+</div>
+
 Professional Experience
 ------
-<div>
+<div class="homepage-list profile-list">
+<div class="homepage-entry">
 <div class="profile-thumbnail"><img style="width: 75px" src="../hyximages/prof/Microsoft.webp" loading="lazy" decoding="async"></div>
-<p style="line-height:125%">
+<div class="entry-content"><p style="line-height:125%">
   <font size="4"><b>Microsoft Research Asia, Beijing, China</b><br></font> 
   <font size="2">December 2021 - April 2022<br></font> 
   <font size="2">Research Intern at Internet Graphics Group<br></font>
   <font size="2"> Mentored by <a href="http://jlyang.org/">Jiaolong Yang</a></font>
-</p>  
+</p></div>
+</div>
+
 </div>
 
 Professional Activities

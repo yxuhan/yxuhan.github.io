@@ -1,24 +1,34 @@
-/* Preserve the homepage's 175px / 75px thumbnails and 10px text gap.
-   Minimum float heights match the former 10px spacer images' aspect ratios. */
-.publication-thumbnail,
-.profile-thumbnail {
-  float: left;
-  margin-right: 10px;
+/* Each entry sizes to its content; one shared gap controls vertical rhythm. */
+.homepage-list {
+  display: grid;
+  row-gap: 20px;
+  margin: 0;
 }
-.publication-thumbnail {
-  width: 175px;
-  min-height: 120.408163px;
+.publication-list { --thumbnail-width: 175px; }
+.profile-list { --thumbnail-width: 75px; }
+.homepage-entry {
+  display: grid;
+  grid-template-columns: var(--thumbnail-width) minmax(0, 1fr);
+  column-gap: 10px;
+  align-items: start;
 }
-.profile-thumbnail {
-  width: 75px;
-  min-height: 74.285714px;
+.homepage-list .publication-thumbnail,
+.homepage-list .profile-thumbnail {
+  float: none;
+  width: 100%;
+  min-height: 0;
+  margin: 0;
 }
-.publication-thumbnail img,
-.publication-thumbnail video,
-.profile-thumbnail img {
+.homepage-entry img,
+.homepage-entry video {
   display: block;
   float: none;
   width: 100%;
   max-width: 100%;
   height: auto;
+}
+.page__content .homepage-entry p { margin: 0; }
+@media (max-width: 480px) {
+  .publication-list { --thumbnail-width: 120px; }
+  .homepage-entry video { width: 100% !important; }
 }
