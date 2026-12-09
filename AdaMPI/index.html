@@ -84,21 +84,21 @@
                 <ul class="nav nav-pills nav-justified">
                     <li>
                         <a href="https://arxiv.org/pdf/2205.11733.pdf">
-                            <img src="./files/paper.png" height="60px">
+                            <img src="files/paper.webp" height="60px">
                             <h4><strong>Paper</strong></h4>
                         </a>
                     </li>
 
                     <li>
                         <a href="https://arxiv.org/abs/2205.11733">
-                            <img src="../style/common/arxiv.png" height="60px">
+                            <img src="../style/common/arxiv.png" height="60px" loading="lazy" decoding="async">
                             <h4><strong>ArXiv</strong></h4>
                         </a>
                     </li>
 
                     <li>
                         <a href="https://github.com/yxuhan/AdaMPI">
-                            <img src="../style/common/github.png" height="60px">
+                            <img src="../style/common/github.png" height="60px" loading="lazy" decoding="async">
                             <h4><strong>Code</strong></h4>
                         </a>
                     </li>
@@ -110,13 +110,13 @@
             <div class="col-md-12 col-md-offset-0 text-center">
                 <div class="row">
                     <div class="col-md-4">
-                        <img src="files/3dp1.gif" width="100%">
+                        <video style="display:block;width:100%;height:auto;" width="346" height="232" autoplay muted loop playsinline preload="none" data-lazy-video poster="files/3dp1.poster.webp" aria-label="Animated novel view synthesis"><source data-src="files/3dp1.mp4" type="video/mp4"></video>
                     </div>
                     <div class="col-md-4">
-                        <img src="files/3dp2.gif" width="100%"> 
+                        <video style="display:block;width:100%;height:auto;" width="346" height="232" autoplay muted loop playsinline preload="none" data-lazy-video poster="files/3dp2.poster.webp" aria-label="Animated novel view synthesis"><source data-src="files/3dp2.mp4" type="video/mp4"></video>
                     </div>
                     <div class="col-md-4">
-                        <img src="files/3dp3.gif" width="100%">
+                        <video style="display:block;width:100%;height:auto;" width="692" height="462" autoplay muted loop playsinline preload="none" data-lazy-video poster="files/3dp3.poster.webp" aria-label="Animated novel view synthesis"><source data-src="files/3dp3.mp4" type="video/mp4"></video>
                     </div>
                 </div>
                 
@@ -139,7 +139,7 @@
                     Overview
                 </h2>
                 <hr style="margin-top:0px">
-                <img src="./files/framework.png" class="img-responsive" alt="overview"><br>
+                <img src="files/framework.webp" class="img-responsive" alt="overview" loading="lazy" decoding="async"><br>
                 <p class="text-justify" style="font-size: 16px;">
                     Overview of our <b>AdaMPI</b> method.
                     Given a single color image and a depth map estimated by off-the-shelf monocular depth estimators, our method predicts a multiplane image (MPI) with plane depth adjustment for novel view synthesis. 
@@ -157,7 +157,7 @@
                 <hr style="margin-top:0px">
                 <div class="text-center">
                     <div style="position:relative;padding-top:56.25%;">
-                        <iframe src="https://www.youtube.com/embed/1tzYr8dp0oY" allowfullscreen=""
+                        <iframe loading="lazy" src="https://www.youtube.com/embed/1tzYr8dp0oY" allowfullscreen=""
                             style="position:absolute;top:0;left:0;width:100%;height:100%;"></iframe>
                     </div>
                 </div>
@@ -241,6 +241,7 @@
         </div>
 
 
+<script src="../style/common/lazy-media.js" defer></script>
 </body>
 
 </html>

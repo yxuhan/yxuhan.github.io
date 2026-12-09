@@ -81,7 +81,7 @@ analytics:
 # Site Author
 author:
   name             : "Yuxuan Han"
-  avatar           : "../hyximages/hyx.png"
+  avatar           : "../hyximages/hyx.webp"
   # bio              : ""
   bio              : "Ph.D. student @ Tsinghua University. My research focuses on neural rendering and 3D computer vision."
   location         : "Beijing, China"

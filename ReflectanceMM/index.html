@@ -78,7 +78,7 @@
                 <ul class="nav nav-pills nav-justified">
                     <li>
                         <a href="https://arxiv.org/abs/2303.11686">
-                            <img src="./files/paper.png" height="60px">
+                            <img src="files/paper.webp" height="60px">
                             <h4><strong>Paper</strong></h4>
                         </a>
                     </li>
@@ -92,7 +92,7 @@
 
                     <li>
                         <a href="https://github.com/yxuhan/ReflectanceMM">
-                            <img src="../style/common/github.png" height="60px">
+                            <img src="../style/common/github.png" height="60px" loading="lazy" decoding="async">
                             <h4><strong>Code</strong></h4>
                         </a>
                     </li>
@@ -133,7 +133,7 @@
                     Overview
                 </h2>
                 <hr style="margin-top:0px">
-                <img src="./files/teaser.png" class="img-responsive" alt="overview"><br>
+                <img src="files/teaser.webp" class="img-responsive" alt="overview" loading="lazy" decoding="async"><br>
                 <p class="text-justify" style="font-size: 16px;">
                     We propose the first 3D morphable face reflectance model (<b>ReflectanceMM</b>) with spatially varying BRDF and a technique to train the model with low-cost publicly-available data. We represent face reflectance as a Lambertian BRDF combined with the linear combination of Blinn-Phong BRDFs with different predefined specular exponents. The reflectance parameters for each face vertex are the diffuse albedo and a set of weights. We show the first 3 principal components of diffuse albedo and spatially varying weights here in non-linear sRGB space.
                 </p>
@@ -150,9 +150,7 @@
                 <p class="text-justify" style="font-size: 16px;">
                     We test our method on the challenging One-Light-At-a-Time (OLAT) setup. Our method can render decent high-frequency facial specularities.
                 </p>
-                <video style="width:100%;height:100%;" playsinline autoplay loop preload muted>
-                    <source src="./files/OLAT.mp4" type="video/mp4">
-                </video>
+                <video style="display:block;width:100%;height:auto;" width="1444" height="812" autoplay muted loop playsinline preload="none" data-lazy-video poster="files/OLAT.poster.webp" aria-label="OLAT rendering results"><source data-src="files/OLAT.web.mp4" type="video/mp4"></video>
                 <hr style="margin-top:0px">
             </div>
         </div>
@@ -167,9 +165,7 @@
                 <p class="text-justify" style="font-size: 16px;">
                     Our method can obtain realistic rendering results under real-world environment map.
                 </p>
-                <video style="width:100%;height:100%;" playsinline autoplay loop preload muted>
-                    <source src="./files/relight.mp4" type="video/mp4">
-                </video>
+                <video style="display:block;width:100%;height:auto;" width="1444" height="812" autoplay muted loop playsinline preload="none" data-lazy-video poster="files/relight.poster.webp" aria-label="relight rendering results"><source data-src="files/relight.web.mp4" type="video/mp4"></video>
                 <hr style="margin-top:0px">
             </div>
         </div>
@@ -184,9 +180,7 @@
                 <p class="text-justify" style="font-size: 16px;">
                     Compared to <a href="https://faces.dmi.unibas.ch/bfm/main.php?nav=1-0&id=basel_face_model">BFM09</a>, our method successfully render plausible facial specularities since we adopt a non-Lambertian reflectance representation. Compared to <a href="https://github.com/waps101/AlbedoMM">AlbedoMM</a>, our method achieves more realistic results since we can model both spatially varying specular intensity and shiness. <b>Please ignore the color difference and only focus on the distribution of facial specularities</b> since we do not have the ground truth light color information of the Multi-PIE dataset; we render our method and the competitors using the same white point light source for a fair comparison.
                 </p>
-                <video style="width:100%;height:100%;" playsinline autoplay loop preload muted>
-                    <source src="./files/cmp_video.mp4" type="video/mp4">
-                </video>
+                <video style="display:block;width:100%;height:auto;" width="1920" height="1080" autoplay muted loop playsinline preload="none" data-lazy-video poster="files/cmp_video.poster.webp" aria-label="cmp_video rendering results"><source data-src="files/cmp_video.mp4" type="video/mp4"></video>
                 <hr style="margin-top:0px">
             </div>
         </div>
@@ -267,6 +261,7 @@
         </div>
 
 
+<script src="../style/common/lazy-media.js" defer></script>
 </body>
 
 </html>

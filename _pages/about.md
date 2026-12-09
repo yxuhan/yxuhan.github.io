@@ -36,7 +36,7 @@ Education Experience
 ------
 <!-- <img style="float: left; width: 15%" src="..\hyximages\edu\BIT.jpeg"> -->
 <div>
-<img style="float: left; width: 75px" src="../hyximages/edu/THU.jpeg">
+<img style="float: left; width: 75px" src="../hyximages/edu/THU.webp" loading="lazy" decoding="async">
 <img style="float: left" src="../hyximages/border_row1.png" width="10px">
 <p style="line-height:125%">
   <font size="4"><b>Tsinghua University, Beijing, China</b><br></font> 
@@ -48,7 +48,7 @@ Education Experience
 <br>
 
 <div>
-<img style="float: left; width: 75px" src="../hyximages/edu/BIT.jpeg">
+<img style="float: left; width: 75px" src="../hyximages/edu/BIT.webp" loading="lazy" decoding="async">
 <img style="float: left" src="../hyximages/border_row1.png" width="10px">
 <p style="line-height:125%">
   <font size="4"><b>Beijing Institute of Technology, Beijing, China</b><br></font> 
@@ -106,7 +106,7 @@ Publications
 
 <!-- AutoHuman publication: begin -->
 <div id="autohuman-publication">
-  <a href="../AutoHuman/index.html"><img style="float: left" src="../hyximages/pub/autohuman.webp?v=8bd0a4f96f98" width="175px" alt="Smartphone capture, reconstructed AutoHuman character, facial animation and relighting"></a>
+  <a href="../AutoHuman/index.html"><img style="float: left" src="../hyximages/pub/autohuman.webp?v=8bd0a4f96f98" width="175px" alt="Smartphone capture, reconstructed AutoHuman character, facial animation and relighting" loading="lazy" decoding="async"></a>
 </div>
 <div>
   <img style="float: left" src="../hyximages/border_row2.png" width="10px" alt="">
@@ -139,7 +139,7 @@ Publications
 
 
 <div>
-  <img style="float: left" src="../hyximages/pub/siggraph26-opendelight.png" width="175px">
+  <img style="float: left" src="../hyximages/pub/siggraph26-opendelight.webp" width="175px" loading="lazy" decoding="async">
 </div>
 <div>
   <img style="float: left" src="../hyximages/border_row2.png" width="10px">
@@ -175,7 +175,7 @@ Publications
 <br>
 
 <div>
-  <img style="float: left" src="../hyximages/pub/preprint_wildcap.png" width="175px">
+  <img style="float: left" src="../hyximages/pub/preprint_wildcap.webp" width="175px" loading="lazy" decoding="async">
 </div>
 <div>
   <img style="float: left" src="../hyximages/border_row2.png" width="10px">
@@ -211,7 +211,7 @@ Publications
 <br>
 
 <div>
-  <img style="float: left" src="../hyximages/pub/aaai2026-vggtface.png" width="175px">
+  <img style="float: left" src="../hyximages/pub/aaai2026-vggtface.webp" width="175px" loading="lazy" decoding="async">
 </div>
 <div>
   <img style="float: left" src="../hyximages/border_row2.png" width="10px">
@@ -244,7 +244,7 @@ Publications
 <br>
 
 <div>
-  <img style="float: left" src="../hyximages/pub/siggraph25-CoRA++.png" width="175px">
+  <img style="float: left" src="../hyximages/pub/siggraph25-CoRA++.webp" width="175px" loading="lazy" decoding="async">
 </div>
 <div>
   <img style="float: left" src="../hyximages/border_row2.png" width="10px">
@@ -280,7 +280,7 @@ Publications
 <br>
 
 <div>
-  <img style="float: left" src="../hyximages/pub/preprint2312-CoRA.png" width="175px">
+  <img style="float: left" src="../hyximages/pub/preprint2312-CoRA.webp" width="175px" loading="lazy" decoding="async">
 </div>
 <div>
   <img style="float: left" src="../hyximages/border_row2.png" width="10px">
@@ -313,7 +313,7 @@ Publications
 <br>
 
 <div>
-  <img style="float: left" src="../hyximages/pub/cvpr23-ReflectanceMM.png" width="175px">
+  <img style="float: left" src="../hyximages/pub/cvpr23-ReflectanceMM.webp" width="175px" loading="lazy" decoding="async">
 </div>
 <div>
   <img style="float: left" src="../hyximages/border_row2.png" width="10px">
@@ -345,7 +345,7 @@ Publications
 <br>
 
 <div>
-  <img style="float: left" src="../hyximages/pub/siggraph22-AdaMPI.gif" width="175px">
+  <video style="float: left; width:175px; height:auto;" width="346" height="232" autoplay muted loop playsinline preload="none" data-lazy-video poster="../hyximages/pub/siggraph22-AdaMPI.poster.webp" aria-label="Animated novel view synthesis"><source data-src="../hyximages/pub/siggraph22-AdaMPI.mp4" type="video/mp4"></video>
 </div>
 <div>
   <img style="float: left" src="../hyximages/border_row2.png" width="10px">
@@ -377,7 +377,7 @@ Publications
 <br>
 
 <div>
-  <img style="float: left" src="../hyximages/pub/ijcai21-IALS.png" width="175px">
+  <img style="float: left" src="../hyximages/pub/ijcai21-IALS.webp" width="175px" loading="lazy" decoding="async">
 </div>
 <div>
   <img style="float: left" src="../hyximages/border_row2.png" width="10px">
@@ -412,7 +412,7 @@ Publications
 Professional Experience
 ------
 <div>
-<img style="float: left; width: 75px" src="../hyximages/prof/Microsoft.png">
+<img style="float: left; width: 75px" src="../hyximages/prof/Microsoft.webp" loading="lazy" decoding="async">
 <img style="float: left" src="../hyximages/border_row1.png" width="10px">
 <p style="line-height:125%">
   <font size="4"><b>Microsoft Research Asia, Beijing, China</b><br></font> 
