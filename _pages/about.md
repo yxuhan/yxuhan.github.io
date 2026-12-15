@@ -128,7 +128,7 @@ Publications
       <br>
     </font>
     <font size="2">
-      <a href="" aria-disabled="true" onclick="return false;">[paper]</a> /
+      <a href="https://arxiv.org/abs/2612.21482">[paper]</a> /
       <a href="../AutoHuman/index.html">[project]</a> /
       <a href="https://github.com/yxuhan/AutoHuman">[code]</a>
     </font>
